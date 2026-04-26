@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ever Green - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo">
+        Ever Green
+        <div class="logo-tagline">Rooted In Quality</div>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="header">
+      <h1>About Ever Green</h1>
+      <p class="tagline">Our Mission & Vision</p>
+    </header>
+
+    <section>
+      <h2>Mission & Vision</h2>
+      
+      <div class="mission-vision">
+        <div>
+          <h3>Our Mission</h3>
+          <p>To produce quality seedlings for a sustainable future.</p>
+        </div>
+        <div>
+          <h3>Our Vision</h3>
+          <p>Being the root of every thriving farm.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Our Objectives</h2>
+      <ul>
+        <li>Supply quality seedlings to 50 farmers by year-end</li>
+        <li>Achieve 90% germination rate in the first three months</li>
+        <li>Generate income through seedling sales by the second planting season</li>
+        <li>Train 20 farmers in seedling management before distribution</li>
+        <li>Establish a sustainable watering and shading system within two months</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Impact & Future Goals</h2>
+      <ul>
+        <li>Expand to other regions in Uganda</li>
+        <li>Introduce nursery beds for other crops (e.g., vegetables, herbs)</li>
+        <li>Launch a digital platform for seedling orders and farmer training</li>
+        <li>Create employment opportunities for youth in agritech</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Industry References</h2>
+      <ul>
+        <li><a href="https://mtbcoffeeworks.com/" target="_blank">MTB Coffee Works</a></li>
+        <li><a href="https://www.nalubaleholdings.com/coffee-nursery" target="_blank">Nalubale Holdings Coffee Nursery</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Ever Green | Rooted In Quality
+    <p style="margin-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 1rem;">© 2024 Ever Green. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Set active nav link
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', function() {
+        document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

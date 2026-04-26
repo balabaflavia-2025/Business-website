@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ever Green - Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo">
+        Ever Green
+        <div class="logo-tagline">Rooted In Quality</div>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="header">
+      <h1>Gallery</h1>
+      <p class="tagline">Our Work & Projects</p>
+    </header>
+
+    <section>
+      <h2>Our mobile Nursery Beds in Action</h2>
+       <p>Explore our gallery to see the Ever Green Mobile Coffee Nursery Beds in action. These images showcase the innovative design, quality construction, and thriving seedlings that our farmers will  produce with Ever Green solutions.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/image.jpeg" alt="Quality seedlings ready for distribution">
+        </div>
+        <div class="gallery-item">
+          <img src="images/image2.jpeg" alt="Mobile coffee nursery bed">
+        </div>
+        <div class="gallery-item">
+          <img src="images/image3.jpeg" alt="Agricultural farming activities">
+        </div>
+        <div class="gallery-item">
+          <img src="images/image4.jpeg" alt="Seedling propagation process">
+        </div>
+        <div class="gallery-item">
+          <img src="images/image5.jpeg" alt="Mobile nursery bed in use">
+        </div>
+        <div class="gallery-item">
+          <img src="images/image 6.jpeg" alt="seedlings in the nusery bed">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Ever Green | Rooted In Quality
+    
+    <p style="margin-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 1rem;">© 2024 Ever Green. All rights reserved.</p>
+    
+
+  </footer>
+
+  <script>
+    // Set active nav link
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', function() {
+        document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

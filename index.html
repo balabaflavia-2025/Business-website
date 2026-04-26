@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ever Green - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo">
+        Ever Green
+        <div class="logo-tagline">Rooted In Quality</div>
+      </div>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Ever Green</h1>
+        <p class="tagline">Rooted In Quality</p>
+      </div>
+    </header>
+
+    <section>
+    <h2> Welcome to Ever Green</h2>
+               
+      <div class="intro-text">
+        
+        <p><strong>Head Office:</strong> Makerere-Kikoni, Kampala</p>
+        <p><strong>Date of Establishment:</strong> 18th September, 2025</p>
+      </div><p>We are an  agricultural company dedicated to producing premium quality seedlings using innovative mobile nursery solutions for farmers across Uganda.</p>
+                <p>At Ever Green, we believe in sustainable farming practices and providing farmers with the tools they need to succeed. Our flagship product, the Mobile Coffee Nursery Bed, revolutionizes the way seedlings are grown and transported.</p>
+      
+      
+    </section>
+
+    <section class="market-opportunity">
+      <h2>Market Opportunity</h2>
+      
+      
+      
+        <p>Uganda's coffee sector is ripe for innovation.
+        Increasing demand for high-quality seedlings.
+        Limited access to reliable nursery infrastructure.</p>
+      
+
+      <h3>What Ever Green Offers</h3>
+      <ul>
+        <li>Portable, scalable nursery beds for both rural and urban farmers</li>
+        <li>A solution tailored to youth-led agribusinesses and cooperatives</li>
+        <li>A product that supports climate-smart agriculture and reduces transplant shock</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Ever Green | Rooted In Quality
+    <p style="margin-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 1rem;">© 2024 Ever Green. All rights reserved.</p>
+    
+  </footer>
+
+  <script>
+    // Set active nav link
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', function() {
+        document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

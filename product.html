@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ever Green - Product</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <div class="logo">
+        Ever Green
+        <div class="logo-tagline">Rooted In Quality</div>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html" class="active">Product</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <header class="header">
+      <h1>Our Product</h1>
+      <p class="tagline">Mobile Coffee Nursery Bed</p>
+    </header>
+
+    <section>
+      <h2>Mobile Coffee Nursery Bed</h2>
+      <div class="product-intro">
+        <p>Ever Green's flagship innovation is the Mobile Coffee Nursery Bed a modular, eco-conscious solution designed to revolutionize seedling propagation for smallholder farmers and urban growers.</p>
+      <h3>Features</h3>
+        <ul>
+          <li>Multi-compartment layout</li>
+          <li>Wheels for easy relocation</li>
+          <li>Eco-friendly materials</li>
+          <li>Aesthetic appeal</li>
+        </ul></div>
+    </section>
+
+    <section>
+      <div class="product-section">
+     <!--   <h3>Features</h3>
+        <ul>
+          <li>Multi-compartment layout</li>
+          <li>Wheels for easy relocation</li>
+          <li>Eco-friendly materials</li>
+          <li>Aesthetic appeal</li>
+        </ul>
+      </div>-->
+
+      <div class="product-section">
+        <h3>Revenue Model</h3>
+        <ul>
+          <li>Direct sales of mobile nursery beds and seedlings</li>
+          <li>Training packages for farmer groups and cooperatives</li>
+          <li>Partnerships with agricultural NGOs and government programs</li>
+          <li>Seasonal promotions during planting cycles</li>
+        </ul>
+      </div>
+
+      <div class="product-section">
+        <h3>Marketing Strategy</h3>
+        <ul>
+          <li>Expo showcases and live demos</li>
+          <li>Social media campaigns featuring farmer success stories</li>
+          <li>Collaborations with local influencers and agri-entrepreneurs</li>
+          <li>Branded brochures and product visuals for outreach</li>
+        </ul>
+      </div>
+
+      <div class="product-section">
+        <h3>Operations Plan</h3>
+        <ul>
+          <li>Production: Locally sourced wood and metal components</li>
+          <li>Assembly: Skilled youth teams trained in modular construction</li>
+          <li>Distribution: Direct delivery within Makerere and surrounding areas</li>
+          <li>Maintenance: Optional servicing and upgrades for long-term users</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Ever Green | Rooted In Quality
+    <p style="margin-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 1rem;">© 2024 Ever Green. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Set active nav link
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', function() {
+        document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
